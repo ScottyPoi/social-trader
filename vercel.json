@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/execute", "schedule": "*/30 * * * *" }
+  ]
+}
+
+
